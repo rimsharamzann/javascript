@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Cart Quantity</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<h2>Show Quantity</h2>
+		<span>
+			<button
+				class="btn"
+				,
+				onclick="
+            console.log(`Cart Quantity is :  ${cartQuantity}`); "
+			>
+				show Quantity</button
+			><button
+				class="btn"
+				onclick="
+             cartQuantity ++;
+             console.log(`cart Quantity is ${cartQuantity}`);
+            
+            "
+			>
+				add to cart</button
+			><button
+				class="btn"
+				,
+				onclick="
+            
+                         cartQuantity +=2;
+             console.log(`cart Quantity is ${cartQuantity}`);
+            "
+			>
+				+2</button
+			><button
+				class="btn"
+				onclick="
+                         cartQuantity +=3;
+             console.log(`cart Quantity is ${cartQuantity}`);"
+			>
+				+3</button
+			><button
+				class="btn"
+				,
+				onclick="
+            console.log('Resetting Cart Quantity');
+                          cartQuantity =0;
+             console.log(`cart Quantity is ${cartQuantity}`);"
+			>
+				Reset
+			</button>
+		</span>
+		<script>
+			let cartQuantity = 0
+		</script>
+	</body>
+</html>
