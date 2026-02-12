@@ -1,0 +1,13 @@
+Lesson 6 
+-> Boolean
+-
+> If else
+->Comparizon Operators (>,< >=,  <=, ===. !==, ==)
+->logical operators (&&, !, ||)
+-> Algorithm And rock papaer scissors game 
+-> Truthy And Falsy 
+->Shortcuts of id statuemente( ternery(?) , guard(&&) ,default(||))
+
+
+Lesson 7
+Function
